@@ -2,7 +2,7 @@
 <html lang="om">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#176b3a"><title>Jama'aa Barattoota Muslimaa - Nageellee Booranaa</title>
+<meta name="theme-color" content="#176b3a"><title>Jama'aa Barattoota Muslimaa - Nageellee Booranaa - Baga Nagahaan Dhuftaan </title>
 <style>
 :root{--green:#176b3a;--deep:#0d4927;--gold:#d8b64c;--bg:#f4f7f3;--ink:#1e2b22;--muted:#66736a;--line:#e1e9e2;--white:#fff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,sans-serif;color:var(--ink)}button,input,textarea{font:inherit}button{cursor:pointer;border:0}.hidden{display:none!important}.app{max-width:480px;min-height:100vh;margin:auto;background:var(--bg);padding-bottom:76px}.top{background:linear-gradient(135deg,var(--deep),var(--green));color:white;padding:20px 18px 22px;border-radius:0 0 24px 24px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:65px;height:65px;object-fit:contain;background:white;border-radius:50%;padding:3px}.brand h1{font-size:16px;line-height:1.35;margin:0}.brand small{display:block;font-size:11px;opacity:.85;margin-top:5px}.topline{display:flex;justify-content:space-between;align-items:center;margin-top:18px}.topline h2{font-size:19px;margin:0}.pill{font-size:11px;background:#ffffff25;padding:7px 10px;border-radius:30px}.content{padding:16px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:13px;box-shadow:0 3px 12px #163d1b0a}.card h3{margin:0 0 10px;font-size:16px;color:var(--deep)}.muted{color:var(--muted);font-size:13px;line-height:1.55}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:white;border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;min-height:104px;color:var(--ink)}.tile .ico{font-size:23px;display:block;margin-bottom:8px}.tile b{font-size:13px}.tile small{display:block;color:var(--muted);margin-top:4px;font-size:11px}.btn{background:var(--green);color:white;padding:12px 15px;border-radius:11px;font-weight:bold}.btn.alt{background:#eaf3ec;color:var(--deep)}.btn.red{background:#a92e2e}.btn.full{width:100%}.field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:bold;margin-bottom:6px}.field input,.field textarea{width:100%;padding:12px;border:1px solid #d7e1d8;border-radius:10px;background:white;outline-color:var(--green)}textarea{min-height:85px;resize:vertical}.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(480px,100%);display:flex;background:white;border-top:1px solid var(--line);padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:5}.tabs button{flex:1;background:transparent;color:#657269;font-size:10px;padding:5px 2px}.tabs button span{display:block;font-size:19px;margin-bottom:3px}.tabs button.active{color:var(--green);font-weight:bold}.notice{border-left:4px solid var(--gold)}.sector{display:flex;gap:12px;align-items:flex-start}.num{width:34px;height:34px;border-radius:11px;background:#eaf3ec;color:var(--green);display:grid;place-items:center;font-weight:bold;flex:none}.idcard{background:linear-gradient(135deg,#0d4927,#23834b);color:white;border-radius:18px;padding:18px;position:relative;overflow:hidden}.idcard:after{content:'☪';position:absolute;right:8px;bottom:-22px;font-size:100px;color:#ffffff12}.idcard img{width:52px;height:52px;border-radius:50%;background:white;padding:2px;object-fit:contain}.idcard h3{color:white;margin:8px 0}.idcard p{font-size:12px;margin:5px 0}.idnumber{color:#f5df8b;font-weight:bold;letter-spacing:1px}.auth{max-width:440px;margin:28px auto;padding:16px}.authlogo{width:110px;height:110px;object-fit:contain;display:block;margin:12px auto;background:white;border-radius:50%}.auth h2{text-align:center;color:var(--deep);font-size:20px}.center{text-align:center}.small{font-size:11px;color:var(--muted);line-height:1.5}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{flex:1}.listitem{padding:12px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}
@@ -28,7 +28,7 @@
 <div id="authChoice" class="card" style="margin-top:16px"><h3>Seensa Filadhu</h3><p class="muted">Miseensa yookaan bulchaa ta’uu kee filadhu.</p><button class="btn full" type="button" onclick="showLoginType('member')">👤 Login as Member</button><button class="btn alt full" style="margin-top:10px" type="button" onclick="showLoginType('admin')">🔐 Login as Admin</button><p class="center muted" style="margin-top:14px">Miseensa haaraa? <a href="#" onclick="showRegister();return false">Galmaa'i</a></p></div>
 <div id="loginForm" class="hidden"><h3 id="loginHeading">Member Login</h3><p class="muted" id="loginDescription">Miseensa Jama'aa seeni.</p><div class="field"><label>Email</label><input id="loginEmail" type="email" autocomplete="username" placeholder="email kee"></div><div class="field"><label>Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Password kee"></div><button class="btn full" onclick="login()">Seeni</button><p class="center"><a href="#" onclick="backToLoginChoice();return false">← Duubatti deebi'i</a></p><p id="memberRegisterLink" class="center muted">Account hin qabduu? <a href="#" onclick="showRegister();return false">Galmaa'i</a></p></div>
 <div id="registerForm" class="hidden"><h3>Galmee Miseensaa</h3><div class="field"><label>Maqaa guutuu</label><input id="regName" autocomplete="name" placeholder="Maqaa fi akaakuu"></div><div class="field"><label>Lakkoofsa bilbilaa</label><input id="regPhone" inputmode="tel" placeholder="09xxxxxxxx"></div><div class="field"><label>Email</label><input id="regEmail" type="email" autocomplete="email" placeholder="email kee"></div><div class="field"><label>Password (yoo xiqqaate qubee 6)</label><input id="regPassword" type="password" autocomplete="new-password" placeholder="Password uumi"></div><button class="btn full" onclick="register()">Galmaa'i</button><p class="center muted">Account qabdaa? <a href="#" onclick="showLogin();return false">Seeni</a></p></div>
-</div><p class="small center">Hubachiisa: galmeen Email fi Password Firebase Authentication fayyadama. Odeeffannoon miseensaa Firestore keessatti kuufama.</p></section>
+</div><p class="small center">Hubachiisa: galmeen Email fi Password keessaa Mana kuusaa Jama'aa Barattoota muslimaa Keessatti kuufama. Odeeffannoon miseensaa Amiiroota Jama'aa biratti kuufama.</p></section>
 <section id="mainView" class="hidden">
 <header class="top">
 <div class="language-bar" aria-label="Choose language">
@@ -741,5 +741,97 @@ window.firebaseLogout = async function () {
   catch (error) { console.error("Firebase sign out failed:", error); }
 };
 </script>
+<!-- JBM APPEARANCE OPTIONS -->
+<style>
+#jbm-theme-control {
+  position: fixed;
+  right: 14px;
+  bottom: 85px;
+  z-index: 99999;
+  font-family: Arial, sans-serif;
+}
+#jbm-theme-control select {
+  padding: 12px 15px;
+  border: 2px solid #D8B64C;
+  border-radius: 12px;
+  background: #176B3A;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+html[data-jbm-theme="light"] body {
+  background: #F4F7F4 !important;
+  color: #183326 !important;
+}
+html[data-jbm-theme="light"] .card,
+html[data-jbm-theme="light"] .panel,
+html[data-jbm-theme="light"] section,
+html[data-jbm-theme="light"] article,
+html[data-jbm-theme="light"] .box {
+  background: #FFFFFF !important;
+  color: #183326 !important;
+  border-color: #DDE8DE !important;
+}
+html[data-jbm-theme="light"] input,
+html[data-jbm-theme="light"] textarea,
+html[data-jbm-theme="light"] select {
+  background: #FFFFFF !important;
+  color: #183326 !important;
+}
+html[data-jbm-theme="dark"] body {
+  background: #202520 !important;
+  color: #FFFFFF !important;
+}
+html[data-jbm-theme="dark"] .card,
+html[data-jbm-theme="dark"] .panel,
+html[data-jbm-theme="dark"] section,
+html[data-jbm-theme="dark"] article,
+html[data-jbm-theme="dark"] .box {
+  background: #121512 !important;
+  color: #FFFFFF !important;
+  border-color: #3C493E !important;
+}
+html[data-jbm-theme="green"] body {
+  background: #176B3A !important;
+  color: #FFFFFF !important;
+}
+html[data-jbm-theme="green"] .card,
+html[data-jbm-theme="green"] .panel,
+html[data-jbm-theme="green"] section,
+html[data-jbm-theme="green"] article,
+html[data-jbm-theme="green"] .box {
+  background: #F4F7F4 !important;
+  color: #183326 !important;
+  border-color: #D8B64C !important;
+}
+</style>
 
+<div id="jbm-theme-control">
+  <select id="jbmThemeSelect" aria-label="Filannoo halluu">
+    <option value="light">☀️ Light - Adii</option>
+    <option value="dark">🌙 Dark - Gurraacha</option>
+    <option value="green">🌿 Green - Magariisa</option>
+  </select>
+</div>
+
+<script>
+(function () {
+  const select = document.getElementById("jbmThemeSelect");
+
+  function setTheme(theme) {
+    document.documentElement.setAttribute(
+      "data-jbm-theme", theme
+    );
+    localStorage.setItem("jbmTheme", theme);
+    select.value = theme;
+  }
+
+  const saved = localStorage.getItem("jbmTheme") || "light";
+  setTheme(saved);
+
+  select.addEventListener("change", function () {
+    setTheme(this.value);
+  });
+})();
+</script>
 </body></html>
